@@ -4,4 +4,4 @@ Howto crunchbang Linux Mint Xfce Edition.
 
 1. Download and unzip all files
 
-(2. run ./crunchbangmint.sh still todo)
+2. Do `chmod +x crunchbangmint.sh` and run `./crunchbangmint.sh`
