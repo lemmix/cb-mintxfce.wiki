@@ -9,7 +9,7 @@ Download and unzip all files
 * Copy the cb Pipemenus to /usr/local/bin/ `sudo cp cb* /usr/local/bin/` and make them executable `sudo chmod +x /usr/local/bin/cb*`
 
 * Copy menu.xml rc.xml and autostart to ~/.config/openbox/ `sudo cp menu.xml rc.xml autostart ~/.config/openbox/`
-**If that Folder does not exist do `sudo mkdir ~/.config/openbox/` then copy the files.
+* * If that Folder does not exist do `sudo mkdir ~/.config/openbox/` then copy the files.
 
 * Logout and make Openbox your DE and log in again.
 
